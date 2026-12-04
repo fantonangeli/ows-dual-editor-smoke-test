@@ -1,2 +1,4 @@
 node_modules/
 .bob/
+dist/
+.playwright-mcp/
