@@ -6,7 +6,7 @@ Smoke test for installing [`@openworkflowspec/dual-editor`](https://www.npmjs.co
 
 ```bash
 npm install
-npm run dev
+npm run start
 ```
 
 Open http://localhost:5173: the text editor (YAML) and the diagram are shown side by side and kept in sync.

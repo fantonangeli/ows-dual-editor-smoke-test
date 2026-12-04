@@ -4,7 +4,7 @@
   "private": true,
   "description": "Smoke test for @openworkflowspec/dual-editor",
   "scripts": {
-    "dev": "vite",
+    "start": "vite",
     "build": "vite build",
     "typecheck": "tsc"
   },
