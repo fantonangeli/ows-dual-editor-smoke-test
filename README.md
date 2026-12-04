@@ -20,7 +20,7 @@ npm run typecheck   # TypeScript check
 
 ## CI
 
-The `Build` GitHub Actions workflow runs `npm ci`, `npm run typecheck` and `npm run build`. Trigger it manually from the Actions tab (`workflow_dispatch`).
+The `Build` GitHub Actions workflow runs `npm ci`, upgrades to the latest published `@openworkflowspec/dual-editor` (`npm install @openworkflowspec/dual-editor@latest`), prints the installed version, then runs `npm run typecheck` and `npm run build`. Trigger it manually from the Actions tab (`workflow_dispatch`).
 
 ## Structure
 
