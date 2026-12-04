@@ -16,26 +16,23 @@ Object.assign(self, {
   },
 });
 
-const initialContent = JSON.stringify(
-  {
-    document: {
-      dsl: "1.0.0",
-      namespace: "smoke-test",
-      name: "hello-world",
-      version: "0.1.0",
-    },
-    do: [{ greet: { set: { message: "Hello, world!" } } }],
-  },
-  null,
-  2,
-);
+const initialContent = `document:
+  dsl: 1.0.0
+  namespace: smoke-test
+  name: hello-world
+  version: 0.1.0
+do:
+  - greet:
+      set:
+        message: Hello, world!
+`;
 
 function App() {
   const [content, setContent] = useState(initialContent);
   return (
     <DualEditor
       content={content}
-      language="json"
+      language="yaml"
       createLanguageServiceWorker={() => new LanguageServiceWorker()}
       onContentChange={setContent}
     />

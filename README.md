@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173: the text editor (JSON) and the diagram are shown side by side and kept in sync.
+Open http://localhost:5173: the text editor (YAML) and the diagram are shown side by side and kept in sync.
 
 ## Other commands
 
