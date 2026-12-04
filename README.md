@@ -18,6 +18,10 @@ npm run build       # production build in dist/
 npm run typecheck   # TypeScript check
 ```
 
+## CI
+
+The `Build` GitHub Actions workflow runs `npm ci`, `npm run typecheck` and `npm run build`. Trigger it manually from the Actions tab (`workflow_dispatch`).
+
 ## Structure
 
 - `src/index.html`, `src/main.tsx`: app that mounts `DualEditor` and configures the Monaco workers
