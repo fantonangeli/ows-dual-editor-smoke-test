@@ -7,7 +7,7 @@ import { createRoot } from "react-dom/client";
 
 Object.assign(self, {
   MonacoEnvironment: {
-    getWorker(_workerId, label) {
+    getWorker(_workerId: string, label: string) {
       if (label === "editorWorkerService") {
         return new EditorWorker();
       }
@@ -39,4 +39,4 @@ function App() {
   );
 }
 
-createRoot(document.getElementById("root")).render(<App />);
+createRoot(document.getElementById("root")!).render(<App />);

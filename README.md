@@ -14,13 +14,15 @@ Open http://localhost:5173: the text editor (YAML) and the diagram are shown sid
 ## Other commands
 
 ```bash
-npm run build   # production build in dist/
+npm run build       # production build in dist/
+npm run typecheck   # TypeScript check
 ```
 
 ## Structure
 
-- `index.html`, `main.jsx`: app that mounts `DualEditor` and configures the Monaco workers
-- `vite.config.js`: React plugin only
+- `src/index.html`, `src/main.tsx`: app that mounts `DualEditor` and configures the Monaco workers
+- `vite.config.ts`: Vite config (root `src/`, React plugin)
+- `tsconfig.json`: TypeScript config
 
 ## Notes
 
